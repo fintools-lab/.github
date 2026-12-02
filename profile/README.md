@@ -12,9 +12,9 @@
 
 | Repositorio | Qué es | Stack |
 |---|---|---|
-| [api-gamification-finances](https://github.com/fintools-lab/api-gamification-finances) | API para gestionar finanzas personales con gamificación: cuentas, presupuestos, transacciones e importación de estados de cuenta. | TypeScript · Node.js · MongoDB |
-| [gamification-finances](https://github.com/fintools-lab/gamification-finances) | App cliente de finanzas gamificadas. | TypeScript |
-| [finances-mcp](https://github.com/fintools-lab/finances-mcp) | Servidor MCP para consultar tus finanzas desde asistentes de IA (presupuestos, balances, resúmenes). | TypeScript · MCP |
+| [api-gamification-finances](https://github.com/fintools-lab/api-gamification-finances) | API REST de finanzas personales: cuentas, presupuestos, transacciones e importación de estados de cuenta. | TypeScript · Express · Prisma · PostgreSQL |
+| [gamification-finances](https://github.com/fintools-lab/gamification-finances) | Dashboard web de finanzas gamificadas: metas, progreso y gastos. | React · TypeScript · Tailwind |
+| [finances-mcp](https://github.com/fintools-lab/finances-mcp) | Servidor MCP que da a Claude acceso de solo lectura a tus finanzas: cuentas, transacciones y presupuestos. | TypeScript · MCP |
 
 ## Contribuir
 
